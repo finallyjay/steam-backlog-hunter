@@ -15,6 +15,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Security
 
 - The test toolchain's `vite` (pulled in by `vitest`) moves from 8.0.16 to 8.3.7, clearing the open vite advisories (fixed in 8.1.6) (#403)
+- `es-toolkit` (pulled in by `recharts`) moves from 1.50.0 to 1.54.0, clearing the code injection advisory in its `compat` `template` function (GHSA-mc5p-3gj7-h877, fixed in 1.53.1) (#417)
 
 ## [0.13.1] - 2026-10-14
 
